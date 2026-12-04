@@ -40,3 +40,19 @@ to record answers as evidence improves.
 
 [Inspect current status](PROTOTYPE_STATUS.md) · [Read the case study](development/sentinel-review-refactor.md) ·
 [Contribute through GitHub](https://github.com/CU-ESIIL/AI_ready_datasets)
+
+## A useful negative result narrows the design
+
+The real Fire VASE scientific-state experiment found no learned advantage for its
+primary scalar-query workload: validated native caches were exact and cheaper
+under measured cost components. That result helps identify where complexity is
+unnecessary. It leaves open tasks involving native sequences, geometry and
+independent labels. The secondary predictive comparison supplies limited,
+task-specific evidence, with similar performance from a direct neural control.
+
+The next impact claim should therefore be demonstrated on a reviewed question,
+with practical-benefit thresholds, strong baselines and realistic refresh costs.
+The workbench and resource plan support that research; neither establishes remote
+service readiness or production economics.
+
+[Read what we learned and the proposed research agenda](research-story.md).

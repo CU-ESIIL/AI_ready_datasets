@@ -49,3 +49,19 @@ not been computed. The local diagnostics cannot substitute for them. No approved
 real Sentinel MOSAIKS product or completed field-to-satellite synthesis is claimed.
 
 See [verification and reader review](website-review.md) for the completed site checks.
+
+## Research narrative reconciliation — 30 November 2026
+
+Added a linked [research story](../research-story.md) covering the foundation,
+semantic evidence, historical review vetoes, deterministic backend, local workbench,
+synthetic utility studies, native census and executed Milestone8 scientific-state
+experiment. Updated the public Home/Approach/Data/Science/Impact pages, navigation,
+README, validation entry point, study overview and current status. Earlier
+planning-only statements are explicitly scoped to their historical stage.
+
+The synthesis keeps scalar-state encoding distinct from native sequence/polygon
+encoding, exact recovery distinct from retrieval geometry, source fallback distinct
+from payload information, and internal execution distinct from redistribution or
+scientific approval. Proposed next steps are research priorities, not approved
+execution plans. No historical results, source observations, scientific gates or
+operation contracts changed. [Verification record](../testing.md#research-synthesis-verification-30-november-2026).

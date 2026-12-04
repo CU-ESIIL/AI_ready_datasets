@@ -29,6 +29,22 @@ machine representations.
 </figure>
 </div>
 
+## What the work has taught us
+
+The project now connects governed scientific preparation with experiments asking
+when machine representations earn their cost. We built independently callable
+modules, investigated semantic evidence, learned from rejected Sentinel reviews,
+and implemented a local artifact workbench. A separate real Fire VASE study
+encoded observed scientific properties for 278,865 fires.
+
+For its declared scalar queries, exact cached-native operations dominated learned
+representations on measured cost and error. A small secondary prediction benefit
+was similar to a direct neural control. This is evidence for choosing representations
+by task, rather than assuming that an embedding is always an improvement.
+
+[Read the research story and next steps](research-story.md){ .md-button .md-button--primary }
+[Inspect the measured Fire VASE findings](analysis/fire-vase-utility.md)
+
 <p class="eyebrow">The scientific problem</p>
 
 ## Data can be accessible and still be difficult to use together
@@ -203,14 +219,6 @@ only approved operations, and provenance connects representations to their sourc
 | Sentinel metadata/window access, model-backed reviews and MOSAIKS mechanism | PROTOTYPE; no approved real Sentinel MOSAIKS release |
 | Fixture source access and deterministic demonstration agents | MOCKED; explicitly synthetic |
 | General ontology-service integration and automated semantic composition | PLANNED |
-| Ontology depth, dataset potential/diversity and cross-scale justification | UNDER ANALYSIS |
-
-## Scientific validation update — 22 October 2026
-
-The [new scientific validation findings](validation/index.md) retain real graph
-measurements, canonical requirement diagnostics, scoped dataset/pair assessments
-and live model results. Earlier unmeasured/planned statements describe the prior
-architecture snapshot: depth is now measured for three local graphs, while exact
-scientific mappings, independent ecological validity and the weaker-model
-hypothesis remain unvalidated. The real Sentinel and NEON–Sentinel cases still
-require explicit expert decisions; no scientific execution is approved.
+| Three local vocabulary graph measurements | WORKING; graph structure, not scientific compatibility |
+| Real Fire VASE scalar-state representation experiment | WORKING; native caches favored for declared primary tasks |
+| Broader ontology quality, independent ecological validity and cross-scale justification | UNDER ANALYSIS |

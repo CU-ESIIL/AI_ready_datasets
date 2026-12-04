@@ -75,3 +75,18 @@ specific properties. Independent scientific validation requires appropriate exte
 evidence. No universal biological ontology or latent space is claimed.
 
 [Representation implementation](mosaiks-embeddings.md) · [Technical architecture](architecture.md)
+
+## Test whether the representation earns its place
+
+A working encoder is a mechanism, not evidence that every task benefits from it.
+The separate Fire VASE study compared exact native operations, interpretable state,
+PCA and learned representations. For declared scalar queries, native caches were
+exact and dominated learned alternatives on measured cost and error. A limited
+secondary predictive benefit was similar to a direct neural control.
+
+That experiment encoded observed properties plus masks; it did not evaluate this
+raster-to-MOSAIKS path or native polygon/sequence encoders. It supplies a general
+evaluation discipline: separate information recovery, retrieval geometry,
+prediction, source fallback and lifecycle cost, then test each for the intended
+question. [Research narrative](research-story.md) ·
+[Measured experiment](analysis/fire-vase-utility.md).

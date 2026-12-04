@@ -1,0 +1,74 @@
+{
+  "pdf_pages": 10,
+  "quantitative_claims": "selected numerical values and fixed narrative assertions checked by builder",
+  "figure_families": 8,
+  "figure_formats": [
+    "300 dpi PNG",
+    "vector PDF",
+    "vector SVG"
+  ],
+  "experimental_reruns": false,
+  "native_observation_reads": false,
+  "local_manuscript_and_manifest_links": "passed",
+  "pdf_text_extraction": "all pages populated; page numbers verified; no replacement characters",
+  "pdf_sha256": "9ec1316665b8421ef4bbc53acffe4a7206b98f36670b1a329d0c83a0671bf7ff",
+  "visual_review": [
+    {
+      "page": 1,
+      "render_sha256": "18b3b1ccdfed9f0eb1dfe48b98d3b2567c4b0d3798e95a19d279f4a74494ad68",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 2,
+      "render_sha256": "0e72f9c6bf943b29ee815b7535259c0ad3d1b06cd4106eaf2d479a2ce2aa6967",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 3,
+      "render_sha256": "1d392812d873806189da45220150df65f999ef7dc0caff74c75c6fb5fdd14a3a",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 4,
+      "render_sha256": "a7195dac4cd671a9e2d38de3bcddf59ceaae9ab7ebf87984fbc75afe0cf9d616",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 5,
+      "render_sha256": "cc7a7362d3eebb7b9dc740e07f291e2d22900cb4112f580ce9fa3d8439e832ad",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 6,
+      "render_sha256": "621eb810557a8a5fc019f2cc43cf3702f2595dbb6d0ac654d2bb864357659b70",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 7,
+      "render_sha256": "cf20d61b668e56513799011f8a2b0234adb75a93fcd4d81f27d1a3e36d04856a",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 8,
+      "render_sha256": "0657ceab16b95cc6ff411624c14875efa76e6b0f30a015af33e17a344a36c0b2",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 9,
+      "render_sha256": "c7ba4eb6274008a15e9222e27494b910c0b02c3f0c468be180eb4b18fece52a3",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    },
+    {
+      "page": 10,
+      "render_sha256": "b1b91e81aa63f0c4bafa3b5c696d90dcef20c1b0872f5c4c95c0bccb604c0e27",
+      "review": "Visually inspected revised page: readable text and figures, no overlap or clipping, conclusion and sources visible."
+    }
+  ],
+  "visual_corrections": [
+    "Replaced crossing arrows in opening diagram",
+    "Separated retrieval color key from axis label",
+    "Wrapped evidence-matrix labels to prevent column overlap",
+    "Adjusted content to remain above footer on all pages"
+  ],
+  "revision": "Plain-language rewrite: questions and comparisons precede results; scores explained; scientific takeaways emphasized."
+}

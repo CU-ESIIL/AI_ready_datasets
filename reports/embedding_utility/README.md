@@ -1,6 +1,20 @@
 # Embedding utility study
 
-Status: **UNDER ANALYSIS**. Draft v0.2, 20 November 2026. First generated diagnostics run; no agent or independent scientific evaluation.
+Status: **WORKING experiments; broader utility UNDER ANALYSIS**. Synthesis updated
+30 November 2026. The [Milestone8 real scientific-state experiment](fire_vase/milestone-8/README.md)
+and earlier synthetic studies have executed. Real-agent utility and independent
+ecological validation remain untested. The original framework below motivates the
+study; it is not a claim that all experiments remain planned.
+
+The ten-page scientific synthesis, [Are Embeddings Worth It?](are_embeddings_worth_it.pdf),
+connects synthetic diagnostics and observed-state results with strong baselines,
+uncertainty and a proposed geometry experiment. [Editable narrative](are_embeddings_worth_it.md) ·
+[Claim/figure source manifest](source_manifest.md). Regenerate figures and PDF with
+`python scripts/build_embedding_utility_report.py`; this reads retained aggregate
+outputs only and does not rerun experiments.
+
+[Connected research narrative](../../docs/research-story.md) ·
+[Current measured findings](../../docs/analysis/fire-vase-utility.md).
 
 **Core question: is a materialized embedding layer worth it when agents can already
 work with source data through tools?** Agent effectiveness is a testable premise.

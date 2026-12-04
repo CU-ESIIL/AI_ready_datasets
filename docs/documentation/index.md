@@ -4,6 +4,9 @@ Start with the system’s scientific boundaries, run a small example, then inspe
 contracts and implementation. This documentation is maintained as Markdown in the
 same repository as the code. The public site renders that source.
 
+For a connected account of the work, start with [what we built and learned](../research-story.md).
+It links the experimental evidence to its limits and proposed next steps.
+
 ## Choose a path
 
 | Your goal | Start here | Continue with |

@@ -1,11 +1,21 @@
 # Current implementation status
 
-## Embedding utility study — 20 November 2026
+## Reading the current record — 30 November 2026
+
+The [research synthesis](research-story.md) is the current narrative entry point.
+The executed [Milestone8 study](analysis/fire-vase-utility.md) supersedes earlier
+planning-only descriptions of Fire VASE representation evaluation. Synthetic
+milestones, native profiling and real scientific-state learning have distinct
+scopes. No real-agent utility result, approved real Sentinel MOSAIKS release or
+validated ecological analogy is claimed. Later dated/staged sections below retain
+historical implementation context.
+
+## Embedding utility study — historical 20 November planning snapshot
 
 [Separate analysis planning](analysis/embedding-utility.md) is **UNDER ANALYSIS**.
 The scaffold centers the same agent using direct source tools, embedding consumers
 or both, with verified task outcomes and full lifecycle costs. Raster prediction
-is a supporting study; agent competence remains a hypothesis. No runner or new results exist.
+is a supporting study; agent competence remains a hypothesis. At that planning stage, no runner or new results existed; subsequent milestones below supersede this status.
 The [Fire VASE deterministic benchmark](analysis/fire-vase-benchmark.md) is **WORKING**
 with 29 synthetic questions, strict R0/R1/R2 views, three evidence-only metadata
 conditions, independent keys and cost-aware replay. Real-data integration, expert
@@ -330,7 +340,7 @@ A full independent replay produced identical cohort artifacts. Model training an
 publication remain unperformed. Source-linked internal indexes are not public catalog
 entries. See [implementation and scope](analysis/fire-vase-population.md).
 
-## Full-population Fire VASE design — current emphasis
+## Full-population Fire VASE design — pre-Milestone8 scope
 
 Primary analysis includes1,2 and3+ observations; long supported-run prediction is
 secondary. Deterministic short-state preservation, normalized-payload loss, byte

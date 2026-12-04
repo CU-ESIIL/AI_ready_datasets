@@ -1,0 +1,364 @@
+{
+  "C1 population": {
+    "fires": 278865,
+    "rows": 627033,
+    "counts": [
+      161200,
+      47992,
+      69673
+    ],
+    "one_or_two_percent": 75.01550929661306,
+    "source": "S7 census/population-summary; S8 feature-construction"
+  },
+  "C2 whole-fire split": {
+    "train": 194980,
+    "test": 41991,
+    "validation": 41894,
+    "source": "S8 training-complete; validation by subtraction, corroborated by methods"
+  },
+  "C3 recovery": [
+    {
+      "method": "raw_state",
+      "probe": "linear_ridge",
+      "fraction": "1.0",
+      "dimension_or_rank": "20",
+      "stratum": "all",
+      "property": "log_observed_total",
+      "eligible_test_fires": "41991",
+      "undefined_test_fires": "0",
+      "mse": "1.491829671644694e-09",
+      "mae": "2.0827330543570402e-05",
+      "approx_1e_6_fraction": "0.02922054726012717",
+      "exact_preservation": "not established by approximate probes"
+    },
+    {
+      "method": "pca-request16",
+      "probe": "linear_ridge",
+      "fraction": "1.0",
+      "dimension_or_rank": "13",
+      "stratum": "all",
+      "property": "log_observed_total",
+      "eligible_test_fires": "41991",
+      "undefined_test_fires": "0",
+      "mse": "2.6705244635706552e-11",
+      "mae": "3.473578254106485e-06",
+      "approx_1e_6_fraction": "0.1255983425019647",
+      "exact_preservation": "not established by approximate probes"
+    },
+    {
+      "method": "supervised-16",
+      "probe": "linear_ridge",
+      "fraction": "1.0",
+      "dimension_or_rank": "16",
+      "stratum": "all",
+      "property": "log_observed_total",
+      "eligible_test_fires": "41991",
+      "undefined_test_fires": "0",
+      "mse": "0.12401281063940975",
+      "mae": "0.15692017334765646",
+      "approx_1e_6_fraction": "0.0",
+      "exact_preservation": "not established by approximate probes"
+    },
+    {
+      "method": "self_supervised-16",
+      "probe": "linear_ridge",
+      "fraction": "1.0",
+      "dimension_or_rank": "16",
+      "stratum": "all",
+      "property": "log_observed_total",
+      "eligible_test_fires": "41991",
+      "undefined_test_fires": "0",
+      "mse": "0.004426538212229238",
+      "mae": "0.026809779561766948",
+      "approx_1e_6_fraction": "0.0",
+      "exact_preservation": "not established by approximate probes"
+    },
+    {
+      "method": "multitask-16",
+      "probe": "linear_ridge",
+      "fraction": "1.0",
+      "dimension_or_rank": "16",
+      "stratum": "all",
+      "property": "log_observed_total",
+      "eligible_test_fires": "41991",
+      "undefined_test_fires": "0",
+      "mse": "0.0003363368782434188",
+      "mae": "0.00683461877226126",
+      "approx_1e_6_fraction": "0.0",
+      "exact_preservation": "not established by approximate probes"
+    }
+  ],
+  "C4 PCA numerical inverse": {
+    "requested_dimension": "16",
+    "effective_rank": "13",
+    "stratum": "all",
+    "property": "log_observed_total",
+    "eligible_test_fires": "41991",
+    "standardized_mse": "2.499245978756638e-31",
+    "max_absolute_transformed_error": "4.440892098500626e-15",
+    "support_mask_error_rate": "0.0",
+    "scope": "deterministic PCA inverse, no downstream scientific labels; full-rank numerical state roundtrip is not source-bit preservation"
+  },
+  "C5 retrieval": {
+    "methods": [
+      "cached_native",
+      "pca-request16",
+      "self_supervised-16",
+      "multitask-16"
+    ],
+    "coordinate": [
+      1.0,
+      0.8573799182304038,
+      0.8539122428403116,
+      0.898218034776561
+    ],
+    "linear_head": [
+      1.0,
+      1.0,
+      0.8663933304839999,
+      0.947137110653796
+    ],
+    "conditional_coordinate_intervals": [
+      {
+        "artifact": "retrieval-pca-request16-0-errors.npz",
+        "property": "log_observed_total",
+        "queries": "4096",
+        "population_weighted_precision": "0.8573799182304038",
+        "conditional_stratified_query_ci_low": "0.8514884314310418",
+        "conditional_stratified_query_ci_high": "0.8631763689279919",
+        "scope": "finite query diagnostic conditional on fitted models/gallery; spatial/year dependence and refitting not estimated"
+      },
+      {
+        "artifact": "retrieval-self_supervised-16-0-errors.npz",
+        "property": "log_observed_total",
+        "queries": "4096",
+        "population_weighted_precision": "0.8539122428403118",
+        "conditional_stratified_query_ci_low": "0.8473277083947367",
+        "conditional_stratified_query_ci_high": "0.8599343629120775",
+        "scope": "finite query diagnostic conditional on fitted models/gallery; spatial/year dependence and refitting not estimated"
+      },
+      {
+        "artifact": "retrieval-multitask-16-0-errors.npz",
+        "property": "log_observed_total",
+        "queries": "4096",
+        "population_weighted_precision": "0.8982180347765611",
+        "conditional_stratified_query_ci_low": "0.8930779234891575",
+        "conditional_stratified_query_ci_high": "0.9035141653807801",
+        "scope": "finite query diagnostic conditional on fitted models/gallery; spatial/year dependence and refitting not estimated"
+      }
+    ]
+  },
+  "C6 synthetic prediction": {
+    "raw_ridge": {
+      "coverage_90": 0.92578125,
+      "mae_km2_day": 1.290094449206748,
+      "mean_interval_width_km2_day": 5.849702936214341,
+      "mse_log1p": 0.06073660735491965,
+      "n": 256
+    },
+    "learned4_ridge": {
+      "coverage_90": 0.92578125,
+      "mae_km2_day": 1.324093923317876,
+      "mean_interval_width_km2_day": 5.661714579523573,
+      "mse_log1p": 0.06079579509854944,
+      "n": 256
+    },
+    "mlp_end_to_end": {
+      "coverage_90": 0.94140625,
+      "mae_km2_day": 1.3305420455520296,
+      "mean_interval_width_km2_day": 5.965048140657418,
+      "mse_log1p": 0.06052142351945634,
+      "n": 256
+    }
+  },
+  "C7 observed prediction": {
+    "rows": [
+      {
+        "input_depth": "1",
+        "horizon": "1",
+        "method": "raw_state-linear",
+        "parent_history_stratum": "all",
+        "test_fires": "11539",
+        "dependent_test_windows": "29524",
+        "fire_mean_log_growth_mse": "0.18553215292529718",
+        "negative_log_growth_prediction_windows": "0",
+        "scope": "retrospective selected-cohort; no operational availability claim; predictions not clipped"
+      },
+      {
+        "input_depth": "1",
+        "horizon": "1",
+        "method": "raw_state-nonlinear",
+        "parent_history_stratum": "all",
+        "test_fires": "11539",
+        "dependent_test_windows": "29524",
+        "fire_mean_log_growth_mse": "0.18218174883115382",
+        "negative_log_growth_prediction_windows": "0",
+        "scope": "retrospective selected-cohort; no operational availability claim; predictions not clipped"
+      },
+      {
+        "input_depth": "1",
+        "horizon": "1",
+        "method": "self_supervised-16-linear",
+        "parent_history_stratum": "all",
+        "test_fires": "11539",
+        "dependent_test_windows": "29524",
+        "fire_mean_log_growth_mse": "0.1820411518133445",
+        "negative_log_growth_prediction_windows": "0",
+        "scope": "retrospective selected-cohort; no operational availability claim; predictions not clipped"
+      },
+      {
+        "input_depth": "1",
+        "horizon": "1",
+        "method": "direct_neural",
+        "parent_history_stratum": "all",
+        "test_fires": "11539",
+        "dependent_test_windows": "29524",
+        "fire_mean_log_growth_mse": "0.18252873234570527",
+        "negative_log_growth_prediction_windows": "0",
+        "scope": "retrospective selected-cohort; no operational availability claim; predictions not clipped"
+      }
+    ],
+    "relative_improvement_percent": 1.8816151577555995,
+    "paired": {
+      "depth": "1",
+      "horizon": "1",
+      "method": "self_supervised16-linear",
+      "test_fires": "11539",
+      "effect_vs_raw_linear": "-0.0034910011119526976",
+      "conditional_fire_ci_low": "-0.004557409778459861",
+      "conditional_fire_ci_high": "-0.002586922953046197",
+      "scope": "secondary fixed-model, random whole-fire split; extra observed-state pretraining and single-seed uncertainty not controlled by this bootstrap"
+    }
+  },
+  "C8 synthetic transfer": {
+    "B": {
+      "descriptive_fire_resampling_95_interval": [
+        -0.013569594393527968,
+        0.006451880024577416
+      ],
+      "fires": 64,
+      "raw_minus_method_mean_squared_loss": -0.0038467726683218194,
+      "scope": "paired descriptive empirical-fire resampling conditional on fitted/selected models; no refit, wildfire population or multiplicity-adjusted significance"
+    },
+    "C": {
+      "descriptive_fire_resampling_95_interval": [
+        -0.06444779801470864,
+        -0.0230506196714945
+      ],
+      "fires": 64,
+      "raw_minus_method_mean_squared_loss": -0.04396001321701138,
+      "scope": "paired descriptive empirical-fire resampling conditional on fitted/selected models; no refit, wildfire population or multiplicity-adjusted significance"
+    },
+    "D": {
+      "descriptive_fire_resampling_95_interval": [
+        -0.028283752048363267,
+        0.006322533531496554
+      ],
+      "fires": 64,
+      "raw_minus_method_mean_squared_loss": -0.011416940589415801,
+      "scope": "paired descriptive empirical-fire resampling conditional on fitted/selected models; no refit, wildfire population or multiplicity-adjusted significance"
+    }
+  },
+  "C9 synthetic caching": {
+    "on_demand_encoder_plus_probe": {
+      "median_ns": 37500,
+      "min_ns": 36042,
+      "repeats": 31
+    },
+    "stored_embedding_plus_same_probe": {
+      "median_ns": 3125,
+      "min_ns": 2791,
+      "repeats": 31
+    },
+    "raw_features_plus_probe": {
+      "median_ns": 10458,
+      "min_ns": 10209,
+      "repeats": 31
+    },
+    "cached_complete_prediction": {
+      "median_ns": 83,
+      "min_ns": 42,
+      "repeats": 31
+    }
+  },
+  "C10 observed costs": [
+    {
+      "method": "cached_native",
+      "mode": "cached exact scientific operations",
+      "workload": "4096 fixed stratified test fires, all defined transformed observed-property answers (declared log/asinh conventions); common sidecar conditionB; original-unit errors reported separately",
+      "fires_per_batch": "4096",
+      "defined_property_queries_per_batch": "31023",
+      "standardized_fire_mean_property_mse": "0.0",
+      "batch_serving_seconds": "3.37290002789814e-05",
+      "seconds_per_fire_amortized_batch": "8.234619208735694e-09",
+      "measured_fixed_component_seconds": "7.601291666000179",
+      "numeric_representation_storage_bytes": "22309200",
+      "precision": "float64 scientific state; learned serving vectors float32",
+      "physical_IO_bytes": ""
+    },
+    {
+      "method": "cached_complete_answers",
+      "mode": "warm identical-bundle cache; source refresh invalidates",
+      "workload": "4096 fixed stratified test fires, all defined transformed observed-property answers (declared log/asinh conventions); common sidecar conditionB; original-unit errors reported separately",
+      "fires_per_batch": "4096",
+      "defined_property_queries_per_batch": "31023",
+      "standardized_fire_mean_property_mse": "0.0",
+      "batch_serving_seconds": "0.001254187000085949",
+      "seconds_per_fire_amortized_batch": "3.0619799806785863e-07",
+      "measured_fixed_component_seconds": "7.60370941599831",
+      "numeric_representation_storage_bytes": "327680",
+      "precision": "float64 scientific state; learned serving vectors float32",
+      "physical_IO_bytes": ""
+    },
+    {
+      "method": "pca-request16",
+      "mode": "materialized PCA plus supervised linear recovery head",
+      "workload": "4096 fixed stratified test fires, all defined transformed observed-property answers (declared log/asinh conventions); common sidecar conditionB; original-unit errors reported separately",
+      "fires_per_batch": "4096",
+      "defined_property_queries_per_batch": "31023",
+      "standardized_fire_mean_property_mse": "1.9473142086774096e-11",
+      "batch_serving_seconds": "0.0001354374981019646",
+      "seconds_per_fire_amortized_batch": "3.306579543504995e-08",
+      "measured_fixed_component_seconds": "7.916564834002202",
+      "numeric_representation_storage_bytes": "29001960",
+      "precision": "float64 scientific state; learned serving vectors float32",
+      "physical_IO_bytes": ""
+    },
+    {
+      "method": "self_supervised-16",
+      "mode": "materialized float32 embedding plus supervised linear head",
+      "workload": "4096 fixed stratified test fires, all defined transformed observed-property answers (declared log/asinh conventions); common sidecar conditionB; original-unit errors reported separately",
+      "fires_per_batch": "4096",
+      "defined_property_queries_per_batch": "31023",
+      "standardized_fire_mean_property_mse": "0.004464285178557717",
+      "batch_serving_seconds": "0.00017441699856135529",
+      "seconds_per_fire_amortized_batch": "4.258227503939338e-08",
+      "measured_fixed_component_seconds": "8.986225457003457",
+      "numeric_representation_storage_bytes": "17847360",
+      "precision": "float64 scientific state; learned serving vectors float32",
+      "physical_IO_bytes": ""
+    },
+    {
+      "method": "self_supervised-16-on-demand",
+      "mode": "on-demand from already constructed cached native state; native state cost included in fixed component",
+      "workload": "4096 fixed stratified test fires, all defined transformed observed-property answers (declared log/asinh conventions); common sidecar conditionB; original-unit errors reported separately",
+      "fires_per_batch": "4096",
+      "defined_property_queries_per_batch": "31023",
+      "standardized_fire_mean_property_mse": "0.004464285222374657",
+      "batch_serving_seconds": "0.0006217709997144993",
+      "seconds_per_fire_amortized_batch": "1.517995604771727e-07",
+      "measured_fixed_component_seconds": "8.801938956999948",
+      "numeric_representation_storage_bytes": "0",
+      "precision": "float64 scientific state; learned serving vectors float32",
+      "physical_IO_bytes": ""
+    }
+  ],
+  "C11 numeric storage": {
+    "cached_native": "22309200",
+    "self_supervised-16": "17847360"
+  },
+  "C12 fits": {
+    "primary_neural_checkpoints": 75,
+    "source": "S8 training-complete.json"
+  }
+}

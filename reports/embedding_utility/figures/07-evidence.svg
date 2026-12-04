@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="416.16pt" height="203.570929pt" viewBox="0 0 416.16 203.570929" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T09:50:21.167828</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 203.570929 
+L 416.16 203.570929 
+L 416.16 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 59.156929 
+L 408.96 59.156929 
+Q 410.9688 59.156929 410.9688 58.242169 
+L 410.9688 36.287929 
+Q 410.9688 35.373169 408.96 35.373169 
+L 7.2 35.373169 
+Q 5.1912 35.373169 5.1912 36.287929 
+L 5.1912 58.242169 
+Q 5.1912 59.156929 7.2 59.156929 
+z
+" clip-path="url(#pd9c7c2e0f9)" style="fill: #f3f6f7"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.2 84.770209 
+L 408.96 84.770209 
+Q 410.9688 84.770209 410.9688 83.855449 
+L 410.9688 61.901209 
+Q 410.9688 60.986449 408.96 60.986449 
+L 7.2 60.986449 
+Q 5.1912 60.986449 5.1912 61.901209 
+L 5.1912 83.855449 
+Q 5.1912 84.770209 7.2 84.770209 
+z
+" clip-path="url(#pd9c7c2e0f9)" style="fill: #f3f6f7"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 7.2 110.383489 
+L 408.96 110.383489 
+Q 410.9688 110.383489 410.9688 109.468729 
+L 410.9688 87.514489 
+Q 410.9688 86.599729 408.96 86.599729 
+L 7.2 86.599729 
+Q 5.1912 86.599729 5.1912 87.514489 
+L 5.1912 109.468729 
+Q 5.1912 110.383489 7.2 110.383489 
+z
+" clip-path="url(#pd9c7c2e0f9)" style="fill: #f3f6f7"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 7.2 135.996769 
+L 408.96 135.996769 
+Q 410.9688 135.996769 410.9688 135.082009 
+L 410.9688 113.127769 
+Q 410.9688 112.213009 408.96 112.213009 
+L 7.2 112.213009 
+Q 5.1912 112.213009 5.1912 113.127769 
+L 5.1912 135.082009 
+Q 5.1912 135.996769 7.2 135.996769 
+z
+" clip-path="url(#pd9c7c2e0f9)" style="fill: #f3f6f7"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 7.2 161.610049 
+L 408.96 161.610049 
+Q 410.9688 161.610049 410.9688 160.695289 
+L 410.9688 138.741049 
+Q 410.9688 137.826289 408.96 137.826289 
+L 7.2 137.826289 
+Q 5.1912 137.826289 5.1912 138.741049 
+L 5.1912 160.695289 
+Q 5.1912 161.610049 7.2 161.610049 
+z
+" clip-path="url(#pd9c7c2e0f9)" style="fill: #f3f6f7"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 7.2 187.223329 
+L 408.96 187.223329 
+Q 410.9688 187.223329 410.9688 186.308569 
+L 410.9688 164.354329 
+Q 410.9688 163.439569 408.96 163.439569 
+L 7.2 163.439569 
+Q 5.1912 163.439569 5.1912 164.354329 
+L 5.1912 186.308569 
+Q 5.1912 187.223329 7.2 187.223329 
+z
+" clip-path="url(#pd9c7c2e0f9)" style="fill: #f3f6f7"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="7.2" y="17.077969" transform="rotate(-0 7.2 17.077969)">Where the evidence helps - and where it stops</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="15.2352" y="51.510752" transform="rotate(-0 15.2352 51.510752)">Supplied scalar answers</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b76543" x="183.9744" y="45.984385" transform="rotate(-0 183.9744 45.984385)">Added approximation / cost</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="183.9744" y="53.668369" transform="rotate(-0 183.9744 53.668369)">Observed state</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="15.2352" y="77.124032" transform="rotate(-0 15.2352 77.124032)">Future-property prediction</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #176c73" x="183.9744" y="71.597665" transform="rotate(-0 183.9744 71.597665)">Limited, baseline-dependent gain</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="183.9744" y="79.281649" transform="rotate(-0 183.9744 79.281649)">Synthetic + observed</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="15.2352" y="102.737312" transform="rotate(-0 15.2352 102.737312)">Property / pattern retrieval</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #477bb0" x="183.9744" y="97.210945" transform="rotate(-0 183.9744 97.210945)">Metric and supervision determine value</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="183.9744" y="104.894929" transform="rotate(-0 183.9744 104.894929)">Distinct relevance rubrics</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="15.2352" y="128.350592" transform="rotate(-0 15.2352 128.350592)">Repeated identical requests</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #176c73" x="183.9744" y="122.824225" transform="rotate(-0 183.9744 122.824225)">Caching helps; answer caches compete</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="183.9744" y="130.508209" transform="rotate(-0 183.9744 130.508209)">Local timing only</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #213442" transform="translate(15.2352 148.382601)">Ecological inference /</text>
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #213442" transform="translate(15.2352 159.545144)">operational forecasts</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="183.9744" y="148.437505" transform="rotate(-0 183.9744 148.437505)">Not demonstrated</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="183.9744" y="156.121489" transform="rotate(-0 183.9744 156.121489)">Independent targets needed</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #213442" transform="translate(15.2352 173.995881)">Real-agent / multimodal</text>
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #213442" transform="translate(15.2352 185.158424)">utility</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="183.9744" y="174.050785" transform="rotate(-0 183.9744 174.050785)">Not demonstrated</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="183.9744" y="181.734769" transform="rotate(-0 183.9744 181.734769)">No qualifying evaluation</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd9c7c2e0f9">
+   <rect x="7.2" y="13.418929" width="401.76" height="182.952"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -6,6 +6,7 @@ repo_url: "https://github.com/CU-ESIIL/AI_ready_datasets"
 edit_uri: "edit/main/docs/"
 nav:
   - Home: index.md
+  - Research story: research-story.md
   - Approach: approach.md
   - Data: data.md
   - Science: science.md

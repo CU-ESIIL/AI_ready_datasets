@@ -1,6 +1,10 @@
 # Fire VASE: the full observed population
 
-**Current benchmark emphasis:** all native fire IDs, with one-, two- and three-plus-
+The [executed Milestone8 study](fire-vase-utility.md) now supplies the learned
+scientific-state comparisons. This page retains the preceding deterministic audit
+and design scope; statements below about planned learned arms describe that stage.
+
+**Population emphasis:** all native fire IDs, with one-, two- and three-plus-
 observation strata. Long-history prediction is a secondary selected-cohort study.
 Observed history length is not independently established physical fire duration.
 

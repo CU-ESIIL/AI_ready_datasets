@@ -24,9 +24,16 @@ run with the model off. [Model trust boundary](docs/architecture/model-trust.md)
 
 ## Embedding utility analysis
 
-A separate [analysis subproject](reports/embedding_utility/README.md) is **UNDER ANALYSIS**:
-compare embeddings with strong baselines, measure transfer and cost, and retain
-negative/inconclusive findings. No new experiments have run.
+The [research synthesis](docs/research-story.md) connects the architecture, semantic
+validation, review failures, local operations and representation experiments.
+
+The [analysis subproject](reports/embedding_utility/README.md) now includes synthetic
+benchmarks and an executed real Fire VASE scientific-state experiment covering
+278,865 fires. Exact native scalar caches dominated the measured primary workload;
+a small secondary predictive benefit was similar to a direct neural control.
+This evaluates ten observed properties plus support masks, not a native sequence
+or polygon encoder. Real-agent utility and independent ecological validity remain
+open. [Measured findings](docs/analysis/fire-vase-utility.md).
 
 ## Run offline
 

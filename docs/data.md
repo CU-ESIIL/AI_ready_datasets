@@ -22,6 +22,7 @@ its spatial or temporal support. Neither establishes equivalence.
 | Sentinel-2 L2A via EarthSearch STAC / COG | PROTOTYPE live metadata, historical tiny pixel reads, bounded streaming reader | Actual model reviews blocked approved real MOSAIKS execution |
 | NEON | PROTOTYPE public metadata / authenticated file-access boundary | Normalized live observation processing pending; token required |
 | MESA | PLANNED verified service integration | Adapter stub, not a deployed discovery service |
+| Packaged local Fire VASE lake | WORKING internal native census and observed-property representation experiment | Separate analysis; internal authority does not settle redistribution, measurement QA or operational availability |
 | Other biological and environmental sources | PLANNED architecture scope | No integrated source claimed from a fixture |
 
 [Source-specific details and licenses](data-sources.md) · [Live versus fixture workflows](real-data-agents.md)
@@ -54,3 +55,16 @@ map retained artifacts and transient processing separately. The report identifie
 backup, retention, archive, access and model-processing decisions that the project
 still needs to assign. It does not establish new storage infrastructure. Repository
 links become available when the local report changes are published.
+
+## Observed support shaped the Fire VASE study
+
+The internal native census covered 278,865 fire IDs and 627,033 daily observations.
+One- and two-observation histories make up 75.02% of fires. The primary utility
+study therefore includes these strata rather than treating long histories as the
+whole population. Original dates and gaps survive; undefined properties remain
+undefined. Native access and common date/provenance sidecars are accounted for
+separately from encoded payloads.
+
+This analysis does not turn the packaged lake into a public catalog release or a
+new production raster integration. [Census and source scope](analysis/fire-vase-population.md) ·
+[Executed study](analysis/fire-vase-utility.md).

@@ -1,5 +1,29 @@
 # Architectural decisions and repository audit
 
+## 2026-11-30 — Report from retained results, with numerical claim bindings
+
+Generate the ten-page embedding-utility report directly from an editable Markdown
+narrative and retained aggregate CSV/JSON outputs. Keep quantitative figures
+separate from conceptual guidance, bind selected rows and input hashes in the
+source manifest, and check page layout before delivery. Current CSV values take
+precedence over discrepant summary prose; preserve the discrepancy explicitly
+without modifying experimental records. Full-rank PCA preserves retained standardized
+Euclidean geometry, which differs from a scalar-property relevance metric.
+The report is a synthesis, not new scientific execution or redistribution approval.
+See the [report workspace](https://github.com/CU-ESIIL/AI_ready_datasets/tree/main/reports/embedding_utility).
+
+## 2026-11-30 — Connect the research record without flattening evidence scopes
+
+Add a [research synthesis](../research-story.md) as a public reading path across
+existing technical records. Explain mechanisms, findings and proposed next steps
+in connected prose. Treat executed Milestone8 scalar-state work as current evidence
+while preserving earlier synthetic/preparation milestones as historical scopes.
+Do not imply that internal execution authorizes redistribution, that source fallback
+is encoded information, or that a negative scalar benchmark settles sequence,
+geometry, ecological or agent utility. Reconcile overview status claims rather
+than changing historical experiment outputs. No scientific contracts or gates change.
+
+
 ## 2026-10-26 — All-TACC storage and versioned backup planning
 
 At user direction, inference spending and open-model runtime are front-loaded toward ontology/recipe development: 50%/one-third/one-sixth across Years 1/2/3. This changes annual demand allowances, not aggregate totals or scientific execution gates.

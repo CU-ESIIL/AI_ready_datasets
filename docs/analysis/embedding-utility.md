@@ -1,8 +1,17 @@
 # Embedding utility analysis
 
-Status: **UNDER ANALYSIS** — separate analysis subproject, 20 November 2026.
-Initial generated diagnostics are **WORKING**. Agent utility and independent
-scientific validation remain untested.
+Status: **WORKING experiments; broader utility UNDER ANALYSIS**. Updated synthesis:
+30 November 2026. Generated diagnostics, synthetic Fire VASE studies and the real
+[Milestone8 scientific-state experiment](fire-vase-utility.md) have executed.
+Real-agent utility and independent ecological validation remain untested.
+
+The real study includes all 278,865 native fires. Exact native scalar operations
+dominated the declared primary workload on measured cost and error. Learned states
+retained approximate information; a small secondary predictive gain was similar
+to a direct neural control. These results concern ten observed scalar properties
+plus masks, not native sequence/polygon encoding. The sections below trace the
+earlier stages; their planning statements are historical, not current study status.
+[Read the connected research narrative](../research-story.md).
 
 The core question is whether a materialized embedding layer is worth its costs
 when agents can work with source data through tools. The primary comparison gives

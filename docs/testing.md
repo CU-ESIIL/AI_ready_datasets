@@ -233,3 +233,14 @@ grading and bit-identical serving encoding. The full repository suite passed
 validates real artifact/cohort/checkpoint integrity and rehashes selected source
 containers. Neither test status nor checksums establish independent ecological
 validity. [Experiment scope](analysis/fire-vase-utility.md).
+
+## Research synthesis verification — 30 November 2026
+
+The narrative reconciliation changed documentation and navigation only. A fresh
+Python 3.14 environment with the declared dev/embeddings/validation extras ran the
+full repository suite: **398 passed, 14 skipped**. Skipped tests are not counted
+as passed optional integration coverage. Figure and reference regeneration produced
+no changes. Strict MkDocs built successfully into a temporary directory; the site
+checker verified all **77 HTML pages** for local links, fragments, media and image
+alt attributes. These checks verify software/documentation consistency, not new
+scientific findings, model performance or source authorization.

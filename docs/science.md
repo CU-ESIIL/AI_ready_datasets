@@ -54,12 +54,27 @@ move from a site temperature to multi-source annual change. They are proposed
 semantic stress tests, not completed synthesis results. [Candidate dataset pairs](semantics/dataset-benchmarking.md#pairs-reveal-what-individual-datasets-cannot)
 show where support, methods and taxonomic interpretation will need review.
 
-## Scientific validation update — 22 October 2026
+## A separate empirical question: what makes a representation useful?
 
-The [new scientific validation findings](validation/index.md) retain real graph
-measurements, canonical requirement diagnostics, scoped dataset/pair assessments
-and live model results. Earlier unmeasured/planned statements describe the prior
-architecture snapshot: depth is now measured for three local graphs, while exact
-scientific mappings, independent ecological validity and the weaker-model
-hypothesis remain unvalidated. The real Sentinel and NEON–Sentinel cases still
-require explicit expert decisions; no scientific execution is approved.
+The Fire VASE work asks whether learned coordinates improve on native observations
+and interpretable scientific summaries. It is a separate analysis, not a newly
+enabled science track. Early synthetic experiments tested learning and transfer;
+a later native census showed why the primary evaluation needed short histories:
+75.02% of recorded fires have only one or two observations. Record count describes
+observed support, not physical lifetime.
+
+The executed Milestone8 study includes 278,865 fires and encodes ten observed
+properties plus support masks. Exact native scalar answers dominated learned
+methods on measured primary cost and error. Full-rank PCA could reconstruct the
+numerical state while changing retrieval neighborhoods: preserving values and
+preserving a useful distance are different goals. A small secondary next-day
+prediction gain was similar to a direct neural control.
+
+These results support task-specific evaluation. They do not establish ecological
+analogy, operational forecast skill or a general verdict on native sequence and
+polygon encoders, which this study did not test. The next scientific step is to
+define an independent target whose meaning and practical benefit are reviewed
+before training, with strong native baselines and appropriate support.
+
+[Measured study](analysis/fire-vase-utility.md) ·
+[Full research narrative and next steps](research-story.md)

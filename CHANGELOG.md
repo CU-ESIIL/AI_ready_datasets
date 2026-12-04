@@ -1,5 +1,33 @@
 # Changelog
 
+## 2026-11-30 — Ten-page embedding utility scientific report
+
+- Revised the prose for scientists new to the project: introduce each question and
+  comparison before results, explain chart scores and distinguish the high-level
+  scientific lessons from supporting technical detail.
+
+- Synthesized Milestones 1-8 in an editable narrative and ten-page PDF with eight
+  evidence/conceptual figures in PDF, SVG and high-resolution PNG formats.
+- Added reproducible aggregate-only report generation, exact selected values,
+  input hashes, source selectors and per-page layout/visual verification.
+- Used current prediction CSV values where older results prose differed; kept
+  historical outputs unchanged. Separated scalar-state recovery, metrics,
+  predictive controls, source fallback and scoped compute/caching costs.
+- Proposed an independently defined geometry/sequence experiment without granting
+  access, execution or scientific approval. No models were refit or source rows read.
+
+## 2026-11-30 — Research synthesis and documentation reconciliation
+
+- Added a connected research narrative spanning architecture, semantic validation,
+  review failures, deterministic execution, local operations and Fire VASE studies.
+- Explained measured findings, negative results, evidence limits and proposed next
+  steps; linked public narratives to technical evidence.
+- Reconciled planning-only overview claims with executed Milestone8 work, retaining
+  historical scopes, scientific vetoes and source/publication boundaries.
+- Updated website navigation, Home/Data/Science/Impact, validation and study entry
+  points. No scientific operation, experiment, approval or source access changed.
+
+
 ## 2026-11-21 — Recenter Fire VASE on short observed histories
 
 - Made all native IDs primary with1,2,3+ strata; prediction becomes a selected-cohort extension.

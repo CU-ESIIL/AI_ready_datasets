@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="449.554856pt" height="233.247645pt" viewBox="0 0 449.554856 233.247645" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T09:50:21.428800</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 233.247645 
+L 449.554856 233.247645 
+L 449.554856 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.03872 62.372133 
+L 243.43488 62.372133 
+Q 251.47008 62.372133 251.47008 58.047813 
+L 251.47008 36.209997 
+Q 251.47008 31.885677 243.43488 31.885677 
+L 16.03872 31.885677 
+Q 8.00352 31.885677 8.00352 36.209997 
+L 8.00352 58.047813 
+Q 8.00352 62.372133 16.03872 62.372133 
+z
+" clip-path="url(#p90cae1c405)" style="fill: #e9f1f2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 16.03872 99.128853 
+L 243.43488 99.128853 
+Q 251.47008 99.128853 251.47008 94.804533 
+L 251.47008 72.966717 
+Q 251.47008 68.642397 243.43488 68.642397 
+L 16.03872 68.642397 
+Q 8.00352 68.642397 8.00352 72.966717 
+L 8.00352 94.804533 
+Q 8.00352 99.128853 16.03872 99.128853 
+z
+" clip-path="url(#p90cae1c405)" style="fill: #e9f1f2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 16.03872 135.885573 
+L 243.43488 135.885573 
+Q 251.47008 135.885573 251.47008 131.561253 
+L 251.47008 109.723437 
+Q 251.47008 105.399117 243.43488 105.399117 
+L 16.03872 105.399117 
+Q 8.00352 105.399117 8.00352 109.723437 
+L 8.00352 131.561253 
+Q 8.00352 135.885573 16.03872 135.885573 
+z
+" clip-path="url(#p90cae1c405)" style="fill: #e9f1f2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 16.03872 172.642293 
+L 243.43488 172.642293 
+Q 251.47008 172.642293 251.47008 168.317973 
+L 251.47008 146.480157 
+Q 251.47008 142.155837 243.43488 142.155837 
+L 16.03872 142.155837 
+Q 8.00352 142.155837 8.00352 146.480157 
+L 8.00352 168.317973 
+Q 8.00352 172.642293 16.03872 172.642293 
+z
+" clip-path="url(#p90cae1c405)" style="fill: #e9f1f2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 16.03872 209.399013 
+L 243.43488 209.399013 
+Q 251.47008 209.399013 251.47008 205.074693 
+L 251.47008 183.236877 
+Q 251.47008 178.912557 243.43488 178.912557 
+L 16.03872 178.912557 
+Q 8.00352 178.912557 8.00352 183.236877 
+L 8.00352 205.074693 
+Q 8.00352 209.399013 16.03872 209.399013 
+z
+" clip-path="url(#p90cae1c405)" style="fill: #e9f1f2"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 297.27072 62.372133 
+L 396.10368 62.372133 
+Q 404.13888 62.372133 404.13888 58.047813 
+L 404.13888 36.209997 
+Q 404.13888 31.885677 396.10368 31.885677 
+L 297.27072 31.885677 
+Q 289.23552 31.885677 289.23552 36.209997 
+L 289.23552 58.047813 
+Q 289.23552 62.372133 297.27072 62.372133 
+z
+" clip-path="url(#p90cae1c405)" style="fill: #dceadd"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 297.27072 99.128853 
+L 396.10368 99.128853 
+Q 404.13888 99.128853 404.13888 94.804533 
+L 404.13888 72.966717 
+Q 404.13888 68.642397 396.10368 68.642397 
+L 297.27072 68.642397 
+Q 289.23552 68.642397 289.23552 72.966717 
+L 289.23552 94.804533 
+Q 289.23552 99.128853 297.27072 99.128853 
+z
+" clip-path="url(#p90cae1c405)" style="fill: #dceadd"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 297.27072 209.399013 
+L 396.10368 209.399013 
+Q 404.13888 209.399013 404.13888 205.074693 
+L 404.13888 183.236877 
+Q 404.13888 178.912557 396.10368 178.912557 
+L 297.27072 178.912557 
+Q 289.23552 178.912557 289.23552 183.236877 
+L 289.23552 205.074693 
+Q 289.23552 209.399013 297.27072 209.399013 
+z
+" clip-path="url(#p90cae1c405)" style="fill: #dceadd"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="11.2176" y="16.318125" transform="rotate(-0 11.2176 16.318125)">Start with the question, then require a measured advantage</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #213442" x="129.7368" y="49.467147" transform="rotate(-0 129.7368 49.467147)">Validated native operation answers exactly?</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 127.728 60.480613 
+Q 127.728 65.508371 127.728 69.082686 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 129.728 65.082686 
+L 127.728 69.082686 
+L 125.728 65.082686 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="135.7632" y="68.209965" transform="rotate(-0 135.7632 68.209965)">No</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #213442" x="129.7368" y="86.223867" transform="rotate(-0 129.7368 86.223867)">Inexpensive summary answers adequately?</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 127.728 97.237333 
+Q 127.728 102.265091 127.728 105.839406 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 129.728 101.839406 
+L 127.728 105.839406 
+L 125.728 101.839406 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="135.7632" y="104.966685" transform="rotate(-0 135.7632 104.966685)">No</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #213442" x="129.7368" y="122.980587" transform="rotate(-0 129.7368 122.980587)">Learned map improves a meaningful task?</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 127.728 133.994053 
+Q 127.728 139.021811 127.728 142.596126 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 129.728 138.596126 
+L 127.728 142.596126 
+L 125.728 138.596126 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="135.7632" y="141.723405" transform="rotate(-0 135.7632 141.723405)">Yes</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #213442" x="129.7368" y="159.737307" transform="rotate(-0 129.7368 159.737307)">Beats strong direct-model baselines?</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 127.728 170.750773 
+Q 127.728 175.778531 127.728 179.352846 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 129.728 175.352846 
+L 127.728 179.352846 
+L 125.728 175.352846 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="135.7632" y="178.480125" transform="rotate(-0 135.7632 178.480125)">Yes</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #213442" x="129.7368" y="196.494027" transform="rotate(-0 129.7368 196.494027)">Benefit pays full lifecycle / interpretation cost?</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #213442" x="346.6872" y="49.726952" transform="rotate(-0 346.6872 49.726952)">Use native data</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 246.237146 46.588365 
+Q 270.35119 46.588365 293.011789 46.588365 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 289.011789 44.588365 
+L 293.011789 46.588365 
+L 289.011789 48.588365 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="264.3264" y="41.182965" transform="rotate(-0 264.3264 41.182965)">Yes</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213442" transform="translate(303.247356 80.482305)">Use interpretable</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213442" transform="translate(318.983294 92.485039)">summaries</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 246.237146 83.345085 
+Q 270.35119 83.345085 293.011789 83.345085 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 289.011789 81.345085 
+L 293.011789 83.345085 
+L 289.011789 85.345085 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="264.3264" y="77.939685" transform="rotate(-0 264.3264 77.939685)">Yes</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213442" transform="translate(316.840325 190.752465)">Use learned</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #213442" transform="translate(307.412981 202.755199)">representations</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 246.237146 193.615245 
+Q 270.35119 193.615245 293.011789 193.615245 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 289.011789 191.615245 
+L 293.011789 193.615245 
+L 289.011789 195.615245 
+" style="fill: none; stroke: #71818a; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #213442" x="264.3264" y="188.209845" transform="rotate(-0 264.3264 188.209845)">Yes</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #b76543" transform="translate(300.4848 111.469843)">If any evidence test fails:</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #b76543" transform="translate(300.4848 122.272304)">retain the simpler baseline</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #b76543" transform="translate(300.4848 133.074765)">or revise the question.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #71818a" x="296.4672" y="222.804405" transform="rotate(-0 296.4672 222.804405)">Proposed framework; review still required</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p90cae1c405">
+   <rect x="7.2" y="9.831645" width="401.76" height="216.216"/>
+  </clipPath>
+ </defs>
+</svg>
